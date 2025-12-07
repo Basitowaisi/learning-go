@@ -1,0 +1,5 @@
+**/*.go
+*/*.mod
+**/package*.json
+**/package.json
+*.go
